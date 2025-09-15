@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../bio-ner"
+		},
+		{
+			"path": "../lean-ner-gene-disease"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}

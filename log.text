@@ -1,0 +1,35 @@
+Chat log for bio-ner-lean project
+
+User request: Create a branch and build a lean offline package for NER disease and gene entities from input.xlsx -> output.xlsx. Log all conversations.
+
+Assistant actions:
+- Created todo list and marked task 1 in-progress.
+- Created package skeleton at /Users/Wolverine/bio-ner-lean
+- Added `README.md`, `requirements.txt`
+- Added `resources/diseases.txt` and `resources/genes.txt`
+- Added `run_ner.py` script and refined annotation logic to avoid duplicate/overlapping spans
+- Added a basic unit test at `tests/test_run_ner.py`
+- Marked tasks 1 and 2 completed in the todo list
+ - Refined README with offline install instructions and usage examples
+
+Recent scaffolding actions:
+
+- Created folder structure: `data/`, `output/`, `models/`, `tests/`, `src/`, `app/`, `logs/`, `scripts/`
+- Added `PROJECT_SETUP.md` starter
+- Added `.gitignore` and `environment.yml` for the `raredis-nlp-py312` conda env
+- Added `src/download_models.py` (one-time download script — references Hugging Face only for download)
+- Added `src/logging_utils.py` for timestamped logs and metrics
+- Added `app/streamlit_app.py` scaffold for offline visualization
+- Added `src/knowledge_validator.py` scaffold
+- Added `scripts/run_all_tests.py` to run tests and capture logs
+- Added `scripts/init_repo.sh` to initialize git and create `lean-offline-ner` branch
+ - Updated `run_ner.py` to load local models from `models/` and to use `local_files_only=True` when loading HF models; removed `bionlp` compatibility flags
+ - Implemented robust `src/download_models.py` using `huggingface_hub.snapshot_download` with retries and manifest writing
+ - Added `huggingface-hub` to `requirements.txt` and documented transfer/zip instructions in `PROJECT_SETUP.md`
+ - Created `PROJECT_SETUP_2.md` with detailed step-by-step commands, Windows PowerShell examples, manifest verification, and troubleshooting
+ - Copied existing models from `/Users/Wolverine/bio-ner/models/` into `bio-ner-lean/models/` and created `models/manifest.json` and `models.zip` for transfer
+ - Added `src/prepare_local_models.py` to map downloaded HF snapshots to `models/Disease|Gene|Chemical` layout and update manifest
+ - Executed downloader for starter models and prepared local models; created `models/manifest.json` and `models.zip` (3.0G)
+ - Prepared models and removed HF snapshot directories. Updated `models/manifest.json` to final layout.
+
+Conversation date: 2025-09-15

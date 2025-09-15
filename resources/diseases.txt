@@ -1,0 +1,8 @@
+cancer
+diabetes
+Alzheimer's disease
+Parkinson's disease
+hypertension
+viral infection
+covid-19
+SARS-CoV-2

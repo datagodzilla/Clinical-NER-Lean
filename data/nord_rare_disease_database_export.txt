@@ -1,0 +1,83 @@
+Source,"Disease Name","Report URL",Description,Synonyms
+NORD,"Kinesin Family Member 5A (KIF5A)-Related Disorder",https://rarediseases.org/rare-diseases/kinesin-family-member-5a-kif5a-related-disorder/,"<p><strong>Summary</strong></p>
+<p>Kinesin family member 5A<strong> (</strong><em>KIF5A</em>)-related disorder (<em>KIF5A</em>-RD) is a rare disease caused by a change (variant) in the <em>KIF5A </em>gene. The <em>KIF5A</em> gene has instructions to make (codify) the KIF5A protein. Depending on where the variant occurs in the <em>KIF5A </em>gene, the disorder can affect different parts (domains) of the KIF5A protein and result in different signs and symptoms. <sup>1-3</sup> The protein encoded by <em>KIF5A</em> gene has three parts:<sup>1,4,5</sup></p>
+<ul>
+<li>Motor domain: Changes here usually cause spastic paraplegia type 10 (SPG10) or Charcot-Marie-Tooth disease type 2 (CMT2).</li>
+<li>Tail domain: Changes here typically lead to amyotrophic lateral sclerosis (ALS), with or without symptoms of frontotemporal dementia or in infant neonatal intractable myoclonus.</li>
+</ul>
+<ul>
+<li>Stalk domain: Changes here are rare and can cause a wide range of symptoms but do not seem to be linked to a specific set of symptoms.</li>
+</ul>
+<p>The age of onset for <em>KIF5A</em>-RD varies widely, with symptoms appearing from childhood to late adulthood, but usually in middle age. Symptoms of <em>KIF5A</em>-ALS typically start in the mid-40s, which is younger than in classic ALS<em>. KIF5A</em>-SPG10 symptoms usually begin in childhood, but onset at adult age can also occur.</p>
+<p>Diagnosing <em>KIF5A</em>-RD is challenging due to the wide range of symptoms, and genetic testing is required for a definitive diagnosis. Currently, there is no cure available.</p>
+<p>&nbsp;</p>
+","KIF5A-related disorder |KIF5A-RD"
+NORD,"Alanyl-Transfer RNA (tRNA) Synthetase 2 (AARS2)-Related Disorder (AARS2-RD)",https://rarediseases.org/rare-diseases/alanyl-transfer-rna-trna-synthetase-2-aars2-related-disorder-aars2-rd/,"<p><strong>Summary</strong></p>
+<p>Alanyl-transfer RNA (tRNA) synthetase 2 (AARS2)-related disorder (AARS2-RD) is a rare and progressive illness. In infants, it can cause heart muscle dysfunction, leading to severe cardio-respiratory failure. In older people, it can cause the brain’s white matter to deteriorate, affecting personality, thinking and muscle function, and lead to dementia and motor disability. Females with AARS2-RD develop a premature ovarian failure. Eventually, affected individuals may enter a vegetative state.</p>
+<p>AARS2-RD is caused by changes (variants) in the <em>AARS2</em> gene. To cause symptoms, two disease-causing variants of the <em>AARS2</em> gene must be inherited, one from each parent. This means AARS2-RD is inherited in an autosomal recessive manner.</p>
+<p>Diagnosing this condition can be challenging because its symptoms are like those of other disorders. Genetic testing is required to confirm the diagnosis.</p>
+<p>There is no cure, and treatment focuses on managing symptoms.</p>
+<p><strong>Introduction</strong></p>
+<p>AARS2-RD is one of the leukodystrophy disorders. Previously it was classified as adult-onset leukoencephalopathy with axonal spheroids (ALSP). Nowadays, this terminology is being phased out because variants in different genes can cause ALSP. It’s now preferred to classify the disease based on the specific genes involved. Furthermore, diseases associated with these genes often have symptoms beyond ALSP and can occur in childhood.<sup>1,2</sup></p>
+<p>There are four clinical types of ALSP, caused by variants in different genes: CSF1R-related ALSP, AARS2-RD formerly known as ovario leukoencephalopathy, Swedish type hereditary diffuse leukoencephalopathy with spheroids (HDLS-S due to pathogenic variants in ARAS/AARS1 gene), and AARS/AARS2/CSF1R-negative disorder due to unknown genetic variant/variants.</p>
+<p>AARS2- related disorder is classified in two subtypes based on clinical symptoms and time when symptoms start.<sup>1</sup></p>
+<ul>
+<li>Infantile onset cardiomyopathy</li>
+<li>AARS2-related leukoencephalopathy</li>
+</ul>
+<p>AARS2 is inherited in an autosomal recessive pattern.<sup>1</sup></p>
+","AARS2-RD|novel (ovario) leukodystrophy related to AARS2 gene variants|hereditary diffuse leukoencephalopathy with spheroids (HDLS), except some CSF1R-RD families labeled initially as CSF1R-RD, and Swedish HDLS|AARS2 infantile onset cardiomyopathy"
+NORD,"Female Adnexal Tumor of Probable Wolffian Origin",https://rarediseases.org/rare-diseases/female-adnexal-tumor-of-probable-wolffian-origin/,"<p><strong>Summary</strong></p>
+<p>Female adnexal tumor of probable Wolffian origin (FATWO) is a very rare type of tumor that forms in the female reproductive system. It is considered to have low malignant potential, meaning it usually grows slowly and doesn’t often spread (metastasize) to other parts of the body.<sup>1</sup></p>
+<p>The tumor is thought to develop from remnants of the Wolffian duct, a structure present during fetal development. This duct usually disappears in females as they grow but rarely, leftover tissue can form into a tumor like FATWO.<sup>1</sup></p>
+<p><strong>Introduction</strong></p>
+<p>The tumor was first described in 1973 and named based on its location in the broad ligament, an area rich in Wolffian remnants.<sup>1 </sup>The Wolffian duct system passes through several areas of the female reproductive system including the broad ligament, fallopian tubes, ovaries and the lining of the abdominal cavity (peritoneum). This explains why FATWO is usually found in the broad ligament but can also appear in other areas like the ovaries, fallopian tubes, or the space near the vagina.<sup>1,2</sup></p>
+<p>Treatment includes surgery to remove the tumor.</p>
+","Wolffian adnexal neoplasm|Wolffian adnexal tumor|FATWO"
+MONDO,"neurodevelopmental disorder with hypotonia and variable intellectual and behavioral abnormalities",https://rarediseases.org/mondo-disease/neurodevelopmental-disorder-with-hypotonia-and-variable-intellectual-and-behavioral-abnormalities/,,
+MONDO,"neurodevelopmental disorder with hypotonia, brain anomalies, distinctive facies, and absent language",https://rarediseases.org/mondo-disease/277134/,,
+MONDO,"microangiopathy and leukoencephalopathy, pontine, autosomal dominant",https://rarediseases.org/mondo-disease/277135/,,
+MONDO,"fallopian tube endometrioid adenocarcinoma",https://rarediseases.org/mondo-disease/277131/,"<p>An adenocarcinoma that arises from the fallopian tube and resembles the endometrioid adenocarcinoma of the uterus. It usually has a favorable prognosis.</p>
+","endometrioid adenocarcinoma of fallopian tube|endometrioid adenocarcinoma of the fallopian tube|endometrioid carcinoma of fallopian tube|endometrioid carcinoma of the fallopian tube|fallopian tube endometrioid adenocarcinoma|fallopian tube endometrioid cancer|fallopian tube endometrioid carcinoma|fallopian tube endometrioid neoplasm"
+MONDO,"congenital insensitivity to pain syndrome, Marsili type",https://rarediseases.org/mondo-disease/congenital-insensitivity-to-pain-syndrome-marsili-type/,,
+MONDO,"mitochondrial DNA depletion syndrome",https://rarediseases.org/mondo-disease/mitochondrial-dna-depletion-syndrome/,"<p>The mitochondrial DNA (mtDNA) depletion syndrome (MDS) is a clinically heterogeneous group of mitochondrial disorders characterized by a reduction of the mtDNA copy number in affected tissues without mutations or rearrangements in the mtDNA. MDS is phenotypically heterogeneous, and can affect a specific organ or a combination of organs, with the main presentations described being either hepatocerebral (i.e. hepatic dysfunction, psychomotor delay), myopathic (i.e. hypotonia, muscle weakness, bulbar weakness), encephalomyopathic (i.e. hypotonia, muscle weakness, psychomotor delay) or neurogastrointestinal (i.e gastrointestinal dysmotility, peripheral neuropathy). Additional phenotypes include fatal infantile lactic acidosis with methylmalonic aciduria, spastic ataxia (early-onset spastic ataxia-neuropathy syndrome), and Alpers syndrome.</p>
+","mtDNA depletion syndrome"
+MONDO,"Select mitochondrial DNA depletion syndrome, encephalomyopathic form	 mitochondrial DNA depletion syndrome, encephalomyopathic form",https://rarediseases.org/mondo-disease/277129/,"<p>Mitochondrial DNA depletion syndrome, encephalomyopathic form is a group of mitochondrial DNA maintenance syndrome diseases characterized by predominantly neuromuscular manifestations with typically infantile onset of hypotonia, lactic acidosis, psychomotor delay, progressive hyperkinetic-dystonic movement disorders, external ophtalmoplegia, sensosineural hearing loss, generalized seizures and variable renal tubular dysfunction. It may be associated with a broad range of other clinical features.</p>
+","mtDNA depletion syndrome, encephalomyopathic form"
+MONDO,"juvenile absence epilepsy",https://rarediseases.org/mondo-disease/juvenile-absence-epilepsy-2/,"<p>A genetic epilepsy with onset occurring around puberty. Juvenile absence epilepsy is characterized by sporadic occurrence of absence seizures, frequently associated with a long-life prevalence of generalized tonic-clonic seizures (GTCS) and sporadic myoclonic jerks.</p>
+","JAE|epilepsy juvenile absence"
+MONDO,"lupus vulgaris",https://rarediseases.org/mondo-disease/lupus-vulgaris/,"<p>A form of cutaneous tuberculosis. It is seen predominantly in women and typically involves the nasal mucosa; buccal mucosa; and conjunctival mucosa.</p>
+",
+NORD,"Congenital Insensitivity to Pain (CIP)",https://rarediseases.org/rare-diseases/congenital-insensitivity-to-pain-cip/,"<p><strong>Summary</strong></p>
+<p>Congenital insensitivity to pain (CIP) is a term that describes a group of very rare conditions in which a person is unable to feel pain from the time they are born. Individuals with CIP do not have pain from injuries, burns, or infections, which can lead to serious health problems. People with CIP cannot detect harmful levels of heat, cold, or pressure and they may have repeated injuries and difficulty healing.<sup>1</sup></p>
+<p>CIP can be categorized into two distinct groups:<sup>2</sup></p>
+<ul>
+<li>Developmental disorders: In this group, nerve cells that detect pain (nociceptors) fail to develop or “die” early.</li>
+<li>Functional disorders: In this group, nociceptors are present and correctly positioned in the body, but fail to respond to tissue-damage signals, leading to an inability to perceive pain.</li>
+</ul>
+<p>CIP is caused by changes (variants) in different genes. Treatment is focused on the specific symptoms that the affected person has.</p>
+",
+NORD,"Colony Stimulating Factor-1 Receptor-Related Disorder",https://rarediseases.org/rare-diseases/colony-stimulating-factor-1-receptor-related-disorder/,"<p><strong>Summary</strong></p>
+<p>Colony stimulating factor-1 receptor (CSF1R) related disorder (RD) is a rare, progressive neurological disease that causes brain tissue known as white matter to waste away (leukodystrophy) and to form lesions in certain areas of the brain.</p>
+<p>Lesions of this white matter lead to major changes in personality, thinking (cognition) and muscle function, eventually causing people with this disorder to develop dementia and later decline into a vegetative state.</p>
+<p>This condition is caused by changes (disease-causing variants) in the <em>CSF1R</em> gene.</p>
+<p>There are many other diseases that may have similar symptoms, making diagnosis difficult unless genetic testing is done.</p>
+<p>There is no cure yet. Treatment is directed toward the symptoms.</p>
+<p><strong>Introduction</strong></p>
+<p>CSF1R-RD is one type of leukodystrophy disorder. It is estimated by some studies that it accounts for 10% to 25% of adult-onset leukodystrophies.</p>
+<p>CSF1R-RD was previously known as two separate disorders: hereditary diffuse leukoencephalopathy with spheroids (HDLS)<sup>1</sup> and pigmentary orthochromatic leukodystrophy (POLD)<sup>2</sup>. However, it was found that both disorders were linked to <em>CSF1R</em> gene variants <sup>5,6</sup> and they became known as “adult-onset leukoencephalopathy with axonal spheroid” or “ALSP”.<sup>3,4 </sup>More recently, researchers found that another condition, BANDDOS (brain abnormalities, neurodegeneration, and dysosteosclerosis) also known as “early-onset calcifying leukoencephalopathy-skeletal dysplasia” is also caused by <em>CSFIR</em> gene variants. Since these conditions have overlapping symptoms, experts now use the term CSF1R-related disorder (CSF1R-RD) to include all disorders caused by changes in <em>CSF1R</em> gene.<sup>6</sup></p>
+<p>There are three clinical types of <a href=""https://rarediseases.org/rare-diseases/adult-onset-leukoencephalopathy-with-axonal-spheroids-and-pigmented-glia/#complete-report"">ALSP</a> , caused by variants in different genes: <em>CSF1R</em>-related ALSP, <a href=""https://alextlc.org/condition/aars2-related-leukodystrophy/""><em>AARS2</em>-related leukoencephalopathy</a> (<em>AARS2</em>-L), and <a href=""https://www.omim.org/entry/619661"">Swedish type hereditary diffuse leukoencephalopathy with spheroids</a> (HDLS-S).</p>
+<p>CSF1R-related disorder is classified in two subtypes based on when symptoms start: <sup>6,9 </sup></p>
+<ul>
+<li>Early-onset CSF1R-related disorder (before age 18)</li>
+<li>Late-onset CSF1R-related disorder (age 18 or older)</li>
+</ul>
+<p>Early-onset CSF1R-RD is inherited in an autosomal recessive pattern. Late-onset CSF1R-RD is inherited in autosomal dominant pattern.</p>
+","CSF1R-RD |CSF1R-related disorder |hereditary diffuse leukoencephalopathy with spheroids-1 (HDLS1)|leukoencephalopathy, diffuse hereditary, with spheroids|adult-onset leukodystrophy with neuroaxonal spheroids|CSF1R-related adult-onset leukoencephalopathy with axonal spheroids and pigmented glia|CSF1R-related ALSP"
+NORD,"Familial Chylomicronemia Syndrome",https://rarediseases.org/rare-diseases/familial-chylomicronemia-syndrome/,"<p>Familial chylomicronemia syndrome (FCS) is a rare inherited disease characterized by very high levels of a type of fat called triglyceride in the blood. This condition is caused by changes (variants) in genes that impair the normal breakdown of triglycerides carried by chylomicrons, the particles responsible for transporting the fats that are consumed in meals through the bloodstream.<sup>1</sup> Chylomicrons and triglycerides become overabundant in FCS because chylomicron-triglyceride attachments cannot be properly broken down. As a result, triglycerides cannot be properly used and stored.<sup>2</sup></p>
+<p>Most commonly, FCS results from variants in the <em>Lipoprotein Lipase (LPL)</em> gene, which encodes an enzyme essential for breaking down triglycerides. Variants in other genes can also cause FCS. Inheritance is autosomal recessive.</p>
+<p>The hallmark of FCS is persistent and severe hypertriglyceridemia, which can exceed 1,000 mg/dL. This condition significantly increases the risk of acute pancreatitis, a potentially life-threatening condition where the pancreas becomes inflamed, and its function is disrupted. Acute pancreatitis can lead to systemic complications, the most serious being organ failure.<sup>3,4,5</sup></p>
+<p>Other symptoms and signs of FCS may include recurrent abdominal pain, nausea, vomiting and visible fat deposits in the skin (eruptive xanthomas), as well as fatigue and difficulty concentrating due to the systemic effects of fat metabolism abnormalities.</p>
+<p>Because FCS is rare and its symptoms overlap with more common conditions such as familial combined hyperlipidemia or poorly controlled diabetes, diagnosis is often delayed. Genetic testing is typically required to confirm FCS and distinguish it from other causes of high triglyceride levels.<sup>3,4,5</sup></p>
+<p>The primary treatment for FCS is a highly restrictive low-fat diet to minimize triglyceride intake and reduce chylomicron production. Advancements in medical research have led to the development of new therapies. Olezarsen (Tryngolza) is approved by the U.S. Food and Drug Administration (FDA) as an addition to diet, to reduce triglycerides in adults with FCS. Other therapies are being studied that focus on enhancing triglyceride metabolism or replacing deficient enzymes.</p>
+","familial hyperchylomicronemia|hyperchylomicronemia familial "
