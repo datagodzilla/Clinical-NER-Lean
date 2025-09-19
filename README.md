@@ -47,3 +47,31 @@ Example:
 ```bash
 python run_ner.py --input input.xlsx --output output.xlsx --resources resources
 ```
+
+Testing & CI
+------------
+
+This repository includes a simple test harness and a GitHub Actions workflow for unit tests.
+
+- Run the local test suite:
+
+```bash
+python3 run_all_tests.py
+```
+
+- Enable integration tests (requires a running local Solr or use the runner to start Docker):
+
+```bash
+# point at the Solr URL if using the macOS host mapping
+RUN_INTEGRATION=1 SOLR_URL=http://127.0.0.1:8984 python3 run_all_tests.py
+```
+
+- Let the tests manage Docker for you (requires `docker` CLI):
+
+```bash
+RUN_INTEGRATION=1 RUN_DOCKER=1 python3 run_all_tests.py
+```
+
+- CI: the included GitHub Actions workflow at `/.github/workflows/tests.yml` runs unit tests on push/PR. Integration tests are disabled in CI by default and should only be enabled on runners that support Docker.
+
+Test logs are written to `logs/test_run.log`.
